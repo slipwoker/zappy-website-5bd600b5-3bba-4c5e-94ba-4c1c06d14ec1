@@ -2,13 +2,13 @@
 
 An online marketplace-style e-commerce store selling a wide variety of products, inspired by major global platforms like AliExpress, eBay, and Amazon. The store aims to offer diverse product categories with a multi-product catalog and shopping experience similar to large-scale retail marketplaces.
 
-Source: https://idan-king-5bd600b5.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את הפלטפורמה המובילה למסחר אלקטרוני — idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app
+URL: https://example.com
 Description: חנות אונליין בסגנון שוק גלובלי עם מבחר עצום של מוצרים מכל הקטגוריות. חוויית קנייה מהירה, מחירים משתלמים ומשלוחים לכל הארץ. היכנסו עכשיו והתחילו לקנות!
 
 גלו את הפלטפורמה המובילה למסחר אלקטרוני — idan king
@@ -604,7 +604,7 @@ Description: חנות אונליין בסגנון שוק גלובלי עם מב�
 
 ## חוויית שוק חכמה שמשנה את חוקי המשחק — idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app/marketplace-experience
+URL: https://example.com/marketplace-experience
 Description: צללו לתוך חוויית קנייה ייחודית המשלבת מגוון ענק של מוצרים, ממשק נוח וטכנולוגיה מתקדמת. גלו איך הפלטפורמה שלנו הופכת כל רכישה לחוויה בלתי נשכחת. בואו להתרשם!
 
 חוויית שוק חכמה שמשנה את חוקי המשחק — idan king
@@ -1082,7 +1082,7 @@ Description: צללו לתוך חוויית קנייה ייחודית המשלב
 
 ## הערכים שמניעים כל עסקה מוצלחת — idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app/values
+URL: https://example.com/values
 Description: שקיפות, אמינות וחדשנות הם לא רק מילים אצלנו. למדו על הערכים שמובילים אותנו להציע לכם את חוויית הקנייה הטובה ביותר, עם דגש על ניהול מלאי חכם ושירות ללא פשרות.
 
 הערכים שמניעים כל עסקה מוצלחת — idan king
@@ -1487,7 +1487,7 @@ Description: שקיפות, אמינות וחדשנות הם לא רק מילים
 
 ## כל התשובות שיחסכו לכם זמן יקר — idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app/faq
+URL: https://example.com/faq
 Description: יש לכם שאלות על משלוחים, החזרות או תשלומים? ריכזנו את כל התשובות במקום אחד כדי שתוכלו לקבל החלטות מהירות. כנסו עכשיו וקבלו את כל המידע שאתם צריכים!
 
 כל התשובות שיחסכו לכם זמן יקר — idan king
@@ -1885,7 +1885,7 @@ idan king מביאה את חוויית השוק הגלובלי ישירות אל
 
 ## דברו איתנו והתחילו להזיז עסקים — idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה, רוצים לשתף פעולה או סתם להגיד שלום? צוות המומחים שלנו זמין לכל שאלה או בקשה. מלאו את הפרטים ונדאג לחזור אליכם במהירות עם הפתרון המושלם.
 
 דברו איתנו והתחילו להזיז עסקים — idan king
@@ -2294,7 +2294,7 @@ Description: צריכים עזרה, רוצים לשתף פעולה או סתם �
 
 ## מוצרים
 
-URL: https://idan-king-5bd600b5.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - idan king
 
 מוצרים - idan king
@@ -2704,7 +2704,7 @@ Description: המוצרים שלנו - idan king
 
 ## עגלת קניות
 
-URL: https://idan-king-5bd600b5.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - idan king
@@ -2956,7 +2956,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://idan-king-5bd600b5.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - idan king
@@ -3394,7 +3394,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://idan-king-5bd600b5.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - idan king
@@ -3653,7 +3653,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://idan-king-5bd600b5.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - idan king
@@ -4067,7 +4067,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://idan-king-5bd600b5.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - idan king
@@ -4343,7 +4343,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://idan-king-5bd600b5.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - idan king
@@ -4648,7 +4648,7 @@ idan king מחויבת לשביעות רצון לקוחותיה. מדיניות 
 
 ## פרטי המוצר
 
-URL: https://idan-king-5bd600b5.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - idan king
 
 פרטי המוצר - idan king
@@ -4902,7 +4902,7 @@ Description: פרטי המוצר - idan king
 
 ## מוצרים
 
-URL: https://idan-king-5bd600b5.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - idan king
 
 מוצרים - idan king
@@ -5180,7 +5180,7 @@ Description: מוצרים - idan king
 
 ## מדיניות פרטיות
 
-URL: https://idan-king-5bd600b5.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5461,7 +5461,7 @@ idan king ("החברה", "אנו", "שלנו") מחויבת להגן על פרט
 
 ## הצהרת נגישות
 
-URL: https://idan-king-5bd600b5.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5751,7 +5751,7 @@ idan king מחויבת להנגיש את השירותים לכלל הציבור.
 
 ## תנאי שימוש
 
-URL: https://idan-king-5bd600b5.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -6060,7 +6060,7 @@ idan king מספקת E-commerce דרך האתר. השירותים כפופים �
 
 ## תודה רבה | idan king
 
-URL: https://idan-king-5bd600b5.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפניתם ל-idan king. פנייתכם התקבלה בהצלחה במערכת שלנו וצוות המומחים שלנו יחזור אליכם בהקדם האפשרי.
 
 תודה רבה | idan king
