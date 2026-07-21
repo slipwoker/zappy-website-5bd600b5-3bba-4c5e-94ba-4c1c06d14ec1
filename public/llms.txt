@@ -1,0 +1,108 @@
+# idan king — Generative Engine Optimization Map
+
+> An online marketplace-style e-commerce store selling a wide variety of products, inspired by major global platforms like AliExpress, eBay, and Amazon. The store aims to offer diverse product categories with a multi-product catalog and shopping experience similar to large-scale retail marketplaces.
+
+---
+
+## Pages
+
+### בית
+https://idan-king-5bd600b5.zappy5.app
+חנות אונליין בסגנון שוק גלובלי עם מבחר עצום של מוצרים מכל הקטגוריות. חוויית קנייה מהירה, מחירים משתלמים ומשלוחים לכל הארץ. היכנסו עכשיו והתחילו לקנות!
+
+### חוויית שוק
+https://idan-king-5bd600b5.zappy5.app/marketplace-experience
+צללו לתוך חוויית קנייה ייחודית המשלבת מגוון ענק של מוצרים, ממשק נוח וטכנולוגיה מתקדמת. גלו איך הפלטפורמה שלנו הופכת כל רכישה לחוויה בלתי נשכחת. בואו להתרשם!
+
+### ערכים
+https://idan-king-5bd600b5.zappy5.app/values
+שקיפות, אמינות וחדשנות הם לא רק מילים אצלנו. למדו על הערכים שמובילים אותנו להציע לכם את חוויית הקנייה הטובה ביותר, עם דגש על ניהול מלאי חכם ושירות ללא פשרות.
+
+### שאלות נפוצות
+https://idan-king-5bd600b5.zappy5.app/faq
+יש לכם שאלות על משלוחים, החזרות או תשלומים? ריכזנו את כל התשובות במקום אחד כדי שתוכלו לקבל החלטות מהירות. כנסו עכשיו וקבלו את כל המידע שאתם צריכים!
+
+### צור קשר
+https://idan-king-5bd600b5.zappy5.app/contact
+צריכים עזרה, רוצים לשתף פעולה או סתם להגיד שלום? צוות המומחים שלנו זמין לכל שאלה או בקשה. מלאו את הפרטים ונדאג לחזור אליכם במהירות עם הפתרון המושלם.
+
+### Products
+https://idan-king-5bd600b5.zappy5.app/products
+המוצרים שלנו - idan king
+
+### Cart
+https://idan-king-5bd600b5.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://idan-king-5bd600b5.zappy5.app/checkout
+תשלום
+
+### Login
+https://idan-king-5bd600b5.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://idan-king-5bd600b5.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://idan-king-5bd600b5.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://idan-king-5bd600b5.zappy5.app/product/:slug
+פרטי המוצר - idan king
+
+### Category
+https://idan-king-5bd600b5.zappy5.app/category/:slug
+מוצרים - idan king
+
+### תודה רבה | idan king
+https://idan-king-5bd600b5.zappy5.app/thank-you
+תודה שפניתם ל-idan king. פנייתכם התקבלה בהצלחה במערכת שלנו וצוות המומחים שלנו יחזור אליכם בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://idan-king-5bd600b5.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://idan-king-5bd600b5.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://idan-king-5bd600b5.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About idan king
+An online marketplace-style e-commerce store selling a wide variety of products, inspired by major global platforms like AliExpress, eBay, and Amazon. The store aims to offer diverse product categories with a multi-product catalog and shopping experience similar to large-scale retail marketplaces.
+
+## Target Audience
+- משפחות צעירות עירוניות
+- צרכנים ידידותיים לסביבה
+- מחפשי מבצעים אונליין
+
+## Industry
+E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://idan-king-5bd600b5.zappy5.app/sitemap.xml
+- Robots: https://idan-king-5bd600b5.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://idan-king-5bd600b5.zappy5.app/llms-full.txt
+- Products (JSON): https://idan-king-5bd600b5.zappy5.app/products.json
+- Products (Google Merchant RSS): https://idan-king-5bd600b5.zappy5.app/product-feed.xml
